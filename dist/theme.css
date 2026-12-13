@@ -1,0 +1,69 @@
+:root{color-scheme:dark}
+#theme{border-radius:50%;flex:0 0 44px;height:44px;display:grid;place-items:center;border:1px solid #ffffff36;background:#ffffff0e;color:#f2f6ff}
+#theme svg{width:22px;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;transition:transform .4s}
+#theme:hover svg{transform:rotate(28deg)}
+#theme:hover{background:#ccd6ff29}
+.moon,[data-theme=light] .sun{display:none}
+[data-theme=light] .moon{display:block}
+header{gap:12px}header nav{margin:auto}header>.brand,header>.pill,nav a,nav summary{white-space:nowrap}
+:focus-visible{outline:3px solid #809fff;outline-offset:4px}
+.intro h1,.cards h3,.upnext strong,.chapter h2,aside a{overflow-wrap:anywhere}
+.intro h1{font-size:clamp(48px,5.55vw,114px)}
+[data-group=workflow-lab] h1,[data-group=about] h1{font-size:clamp(46px,5.7vw,112px)}
+.hero p{color:#e0e5ff}
+#contact p{color:#fff;text-shadow:0 1px 5px #08164b}
+.word{white-space:nowrap;font-size:13vw}
+body:has(dialog[open]){overflow:hidden}
+#close{width:44px;height:44px}
+@media(max-width:1180px){header>.pill{display:none}}
+@media(max-width:950px){
+header{padding:9px 14px;gap:8px}
+#menu{display:block;font-size:22px;min-width:38px;height:44px;padding:0}
+#theme{margin-left:auto}
+header nav{display:none}nav.open{display:grid;position:absolute;left:0;top:calc(100% + 7px);width:100%;padding:14px;background:#0d1134;border-radius:24px;max-height:76svh;overflow:auto}
+nav.open a,nav.open summary{padding:12px}
+nav.open details>div{position:static;display:grid;grid-template-columns:repeat(2,1fr);box-shadow:none;border:none;background:none;padding:0}
+nav.open details a{white-space:normal}
+}
+@media(max-width:780px){.intro h1{font-size:min(10vw,66px)}.standalone h1{font-size:11vw}.hero p{max-width:91vw}.showcase .slide{min-height:660px}.hero .art{width:min(92vw,440px)}}
+@media(max-width:400px){header{gap:3px;padding:7px 9px}.brand{font-size:17px;gap:6px}.brand img{width:27px}.actions{gap:10px}.plain{font-size:14px}.primary{padding:12px 13px}.tabs{gap:5px}.tabs button{padding:9px}.upnext{gap:8px}}
+[data-theme=light]{color-scheme:light;--ink:#111936;--muted:#404d6d;--accent:#3049cb;--edge:#cbd5f2;--fade:#e5eaff}
+[data-theme=light] body{background:#f7f9ff;color:var(--ink)}
+[data-theme=light] :is(p,.hero p,#contact p,.cards p,dialog p,footer div,aside a){color:var(--muted);text-shadow:none}
+[data-theme=light] :is(.tag,#status,.num,.upnext span,aside strong,.crumb,.cards span,.art small){color:#344d9f}
+[data-theme=light] :is(a:hover,button:hover,nav,.active){color:#263fae}
+[data-theme=light] :is(header,.scrolled header,details>div,nav.open,dialog){background:#ffffffef;border-color:#c4cfec;box-shadow:0 10px 36px #30449418,inset 0 1px white;color:var(--ink)}
+[data-theme=light] :is(.active,nav a:hover,#theme:hover){background:#e6ebff;box-shadow:none}
+[data-theme=light] .brand img{filter:brightness(0) saturate(100%) invert(22%) sepia(100%) saturate(3610%) hue-rotate(233deg)}
+[data-theme=light] :is(#theme,.pill,.controls>button,.tabs button){background:#ffffffa6;border-color:#b7c3e6;color:#1a2c69}
+[data-theme=light] :is(.primary,.pill:hover,.tabs button[aria-pressed=true],.controls>button:hover){background:linear-gradient(115deg,#203cc6,#5932cc);color:white;border-color:transparent;box-shadow:0 8px 26px #3c50cb28}
+[data-theme=light] em{background-image:linear-gradient(110deg,#1841bb,#3950cd 25%,#772bbc 50%,#2449ca 76%,#1841bb)}
+[data-theme=light] #home{background:radial-gradient(ellipse 44% 60% at 75% 52%,#c9d6ff,transparent),radial-gradient(ellipse 95% 33% at 78% 93%,#9083ff,#c4d0ff 61%,transparent 89%),linear-gradient(130deg,#ffffff,#e9eeff)}
+[data-theme=light] .sky{filter:brightness(.45) saturate(3)}
+[data-theme=light] .orbit{border-color:#5c77e366}
+[data-theme=light] .orbit:before{background:#2944d5}
+[data-theme=light] .horizon{background:linear-gradient(#dbdfff,#f7f9ff 18%);box-shadow:0 -2px 4px white,0 -8px 33px #8aaaff}
+[data-theme=light] .intro{background:radial-gradient(ellipse at 78% 45%,rgba(var(--light),.24),transparent 44%),linear-gradient(#edf2ff,#f7f9ff)}
+[data-theme=light] :is(.sculpt,.tile,.form){mix-blend-mode:multiply}
+[data-theme=light] .form{filter:invert(1) hue-rotate(180deg) saturate(1.45) contrast(1.1)}
+[data-theme=light] :is(.cards a,.demo,.showcase,.upnext){border-color:#cdd7f5;background:linear-gradient(135deg,#fff,#edf1ff);box-shadow:0 12px 40px #293c880b}
+[data-theme=light] .cards a:hover{border-color:#889eff;background:#fff}
+[data-theme=light] .cards a:hover b{color:white;background:#3049cf}
+[data-theme=light] .showcase{background:radial-gradient(circle at 75% 42%,#ccdaff,transparent 48%),#fff}
+[data-theme=light] .dots [aria-pressed=true]:after{background:#2039b6}
+[data-theme=light] .board{border-color:#cdd7f5;background:radial-gradient(#7287c73d 1px,transparent 1px) 0 0/18px 18px,radial-gradient(ellipse,#dce4ff,transparent)}
+[data-theme=light] .node{background:white;border-color:#aebee8;color:#3b496d}
+[data-theme=light] .node.lit{background:#2b42c3;color:white;border-color:#455ff1;box-shadow:0 4px 20px #3556ca33}
+[data-theme=light] .map .flow{stroke:#314dde;filter:drop-shadow(0 0 4px #668eff)}
+[data-theme=light] :is(input,textarea){color:var(--ink);background:#fff;border-color:#bac7ee}
+[data-theme=light] :is(input,textarea)::placeholder{color:#5b6785}
+[data-theme=light] #about{background:radial-gradient(ellipse at 24% 50%,#d8dfff,transparent 50%)}
+[data-theme=light] #contact{background:radial-gradient(ellipse at 50% 118%,#a08cf5,#d2dcff 42%,transparent 71%)}
+[data-theme=light] footer{background:linear-gradient(#f9fbff,#dfe7ff);border-color:#ccd6f2}
+[data-theme=light] :is(.word,footer strong,aside .current){color:var(--ink)}
+[data-theme=light] .word:hover{color:#324fc8}
+[data-theme=light] .art small{background:#ffffffbd;padding:6px 12px;border-radius:24px}
+[data-theme=light] .art>img{filter:invert(1) hue-rotate(180deg);mix-blend-mode:multiply}
+[data-theme=light] .pill.primary,[data-theme=light] .tabs button[aria-pressed=true]{background:linear-gradient(115deg,#203cc6,#5932cc);color:white;border-color:transparent}
+[data-theme=light] .pill.primary:hover{background:#1e329e}
+[data-theme=light] header nav a:hover{color:#182f9c}

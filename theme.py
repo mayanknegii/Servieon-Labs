@@ -1,0 +1,3 @@
+toggle='''<button id="theme" type="button" aria-label="Switch to light mode" title="Switch to light mode"><svg aria-hidden="true" viewBox="0 0 24 24"><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4M17.6 17.6 19 19M5 19l1.4-1.4M17.6 6.4 19 5"/></g><path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg></button>'''
+def themed(out):
+ return out.replace('<base href="/">','<base href="/"><script src="theme.js"></script>').replace('</head>','<link rel="stylesheet" href="theme.css"></head>').replace('<button id="menu"',toggle+'<button id="menu"')
